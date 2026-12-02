@@ -6,7 +6,7 @@ import getpass
 
 user = getpass.getuser() 
 
-def authentificator(): # premire ath avec mot de passe 
+def authentificator(): # premiere ath avec mot de passe 
     mot_de_passe_correct = "admin"
     nom_utilisateur = input("Nom d'utilisateur : ")
     for tentatives in range(1, 4): 
